@@ -1,4 +1,5 @@
 cd $PDC_SRC_DIR
+rm -r build
 mkdir build
 cd build
 export ENCWRAPPER_ROOT_DIR=$ENCWRAPPER_DIR
