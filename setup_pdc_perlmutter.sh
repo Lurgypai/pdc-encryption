@@ -48,11 +48,12 @@ echo "export PDC_DIR=$PDC_DIR" >> $WORK_SPACE/pdc_env.sh
 # echo "export HG_HOST=lo" >> $WORK_SPACE/pdc_env.sh
 
 echo "===== SETTING UP LIBFABRIC ====="
-module unload libfabric
-module load libfabric/2.3.1
 
-echo "module unload libfabric" >> pdc_env.sh
-echo "module load libfabric/1.20.1" >> pdc_env.sh
+module unload libfabric
+module laod libfabric/2.3.1
+
+echo "module unload libfabric" >> $WORK_SPACE/pdc_env.sh
+echo "module load libfabric/2.3.1" >> $WORK_SPACE/pdc_env.sh
 
 echo "$LD_LIBRARY_PATH"
 
